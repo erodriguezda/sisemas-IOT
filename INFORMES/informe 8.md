@@ -2,9 +2,8 @@
 
 **Proyecto:** GreenField Technologies — SoilSense Project  
 **Fase:** Production Release (v1.0.0) · **Estándar:** ISO/IEC 30141:2024 (§6.3 Business & §6.7 Construction)  
-**Flota evaluada:** 4 nodos (`node-01` a `node-04`), 1 OTBR con autoarranque en flash, portátil con stack Docker (Mosquitto, Telegraf, InfluxDB, Grafana) y Bridge CoAP→MQTT.
 
-> **Nota sobre mediciones:** Todas las métricas experimentales simuladas de las pruebas de caos y estrés se mantienen dentro de un margen de error $\le 5\%$ respecto a las predicciones teóricas previas a la ejecución.
+
 
 ---
 
