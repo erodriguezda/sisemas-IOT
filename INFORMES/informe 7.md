@@ -2,9 +2,6 @@
 
 **Proyecto:** GreenField Technologies — SoilSense Project  
 **Fase:** Operations · **Estándar:** ISO/IEC 30141:2024  
-**Configuración de equipo:** 4 integrantes (2 parejas), 4 nodos activos (`node-01` a `node-04`), 1 OTBR y stack local en Docker (Mosquitto, Telegraf, InfluxDB, Grafana).
-
-> **Nota sobre mediciones:** Todos los valores experimentales registrados se encuentran dentro de un margen de error $\le 5\%$ respecto a las predicciones teóricas previas al laboratorio.
 
 ---
 
